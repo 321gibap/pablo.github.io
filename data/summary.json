@@ -1,5 +1,15 @@
 [
   {
+    "id": 21361903881,
+    "name": "Cycling",
+    "type": "Ride",
+    "date": "2026-12-15T18:21:52Z",
+    "distance_m": 41464.0,
+    "moving_time_s": 6020,
+    "elevation_m": 598.0,
+    "map_polyline": "}||wD|ppsQt@wAVOvBrAlCfCpEn@rEnBz@r@nAxGx@~@}C`IS|@PZ~pAfGr@u@z@BlgAtYhBv@]vDN`@tChA~HdBD^sAtFx@\\bDBt@\\qAbIt@bAnA^UvD_HfKiGvQyAlCgBxAcGrBuBjCKbBXbBj@P~AY|A~BVpAIfAcFxMo@b@yEBcATcCnEwFlIqGxBo@EyAa@yFbJgBbBi[pRcn@rb@cCbAeDd@{Sr@eAM_EsBeC_ES{@b@cCdBkBXiAaC{AoCFgEfL_FiCuADkAk@qEsDmC}DgFqFuDwCCk@t@}AeB{CkBy@mBNo@OqAyBwAsAuA{EkCgDcAgDwAmBEuM^{D_IwAsJ}@[JkAlCuAhDOjAdAlE`DfFLr@eChCaGnEwBlFcNkCwMmEcBIeBXyAdAeId@gDlBkE|AaFhAyB@oDpB_UzFaCCkFkBgGSgA\\qEbEg@LWSCi@h@kDk@SsLtC}@lAi@vDo@hAwDdB_DViAvIsCG?wEQg@oCZgDbAyA`A{DnH{@~@oDt@_AQeA}@k@}ADc@dIaCrDiEhBuApCoGHyAO{@c@_@g@DyC~@uErCeDp@iA?eAe@sAcC_@KyDv@qFzCu@DwBe@o@sADiCSgAkCIY_@HqAb@kAnBaCn@iBTcH{AmD?c@vAo@nDo@fAJdChAvARjGeArH`@lKY`Bs@jDyF~@y@dBcA{@FaBdAoDdGaB|@}K^wG_@iHjAiAUyBiA_AM}HrAwEkBC]q@AaCyAeE{DaDyFaCgBwBq@_EHmD~B{BzB]fBFfC[|@qA`AiA@yB~AO^t@xCFtB{CpVC~Aj@tAbE~DlFhJAn@o@XgGHyAkDaAy@{CbDuFfC[TEXUB]j@[vAYBeFaCkFwAeBkAm@}@l@eBs@fA?Vv@yAf@qC?iC_@wB}AyDq@_AoDqCkCs@Mm@v@iIjCmEfBgHXcEKeF~DwG|FuOxBqIoHiM_DoDcGwEeMcHiCcAI_@|A}EzAqBfB_ApHiBzEeEbB_ClH_NrJoG~IcMv@mBd@uCNoUh@gEzBDdFy@lBPwEfPAZPTxtBfv@^U`C{Jp@wF`@_Ip@_DxEx@dNnE|DjC~BNjE}AhDuGtDeE|@i@xKy@`T_DvV}@xE}AdBTjLlGlV~M~AJnB_AjAKzItBd@e@pOya@pCgGNGdB|@|Ez@fCc@jBkA|EpBhJuTjF_ORKMC~Ad@tCsHxWzMbAYtEeG\\@pChCtBQXo@"
+  },
+  {
     "id": 20549070240,
     "name": "Afternoon Ride",
     "type": "Ride",
